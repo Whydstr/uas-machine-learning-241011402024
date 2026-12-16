@@ -80,17 +80,3 @@ uts-machine-learning-241011402024/
 ├── Maze_Map.csv
 └── README.md
 ```
-
-
-Keterangan:
-
-tugas_UAS.ipynb – Notebook utama yang berisi implementasi, pengujian, visualisasi, dan analisis.
-
-Kopi_Data.csv – Dataset pelanggan kafe untuk penerapan K-Means.
-
-Smartphone_Data.csv – Dataset spesifikasi smartphone untuk penerapan PCA dan K-Means.
-
-Maze_Map.csv – Dataset peta labirin untuk penerapan Q-Learning.
-
-README.md – Dokumentasi proyek dan ringkasan hasil pengerjaan.
-
