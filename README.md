@@ -73,7 +73,7 @@
 
 ## Struktur Repositori
 
-UAS-Machine-Learning/
+uts-machine-learning-241011402024/
 ├── tugas_UAS.ipynb
 ├── Kopi_Data.csv
 ├── Smartphone_Data.csv
