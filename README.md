@@ -72,13 +72,15 @@
 - Perbedaan yang ditemukan hanya berupa urutan label cluster dan tanda loading PCA, tanpa mengubah interpretasi hasil.
 
 ## Struktur Repositori
-
+```
 uts-machine-learning-241011402024/
 ├── tugas_UAS.ipynb
 ├── Kopi_Data.csv
 ├── Smartphone_Data.csv
 ├── Maze_Map.csv
 └── README.md
+```
+
 
 Keterangan:
 
